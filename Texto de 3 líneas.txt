@@ -1,0 +1,3 @@
+Con Maven he dejado de exportar manualmente archivos .jar desde el IDE y de copiarlos o añadirlos a mano al Build Path de cada proyecto.
+Tampoco tengo que descargar ni gestionar manualmente las librerías externas ni sus dependencias transitivas, ya que Maven las descarga y
+resuelve automáticamente desde el repositorio central al declararlas en el pom.xml.
