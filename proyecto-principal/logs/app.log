@@ -1,0 +1,2 @@
+2026-12-14 01:04:00.475 [main] INFO  es.iesguzmanes.Main - El resultado de sumar 2 y 3 es: 5
+2026-12-14 01:04:00.478 [main] ERROR es.iesguzmanes.Main - Error de prueba registrado con Log4j
